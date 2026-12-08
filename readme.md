@@ -1,5 +1,12 @@
 # FLAME GPU
 
+> [!CAUTION]
+> **This repository contains the legacy version of FLAME GPU (1.x) which is no longer maintained.**
+>
+> This repository has been moved to https://github.com/FLAMEGPU/FLAMEGPU-legacy.
+>
+> **The https://github.com/FLAMEGPU/FLAMEGPU repo is transitioning to contain FLAME GPU >= 2 (previously at https://github.com/FLAMEGPU/FLAMEGPU2).**
+
 http://www.flamegpu.com
 
 Current version: `1.5.0`
@@ -16,21 +23,21 @@ The advantages of our contribution are three fold.
 
 ## Documentation
 
-The FLAME GPU documentation and user guide can be found at [http://docs.flamegpu.com](http://docs.flamegpu.com), with source hosted on GitHub at [FLAMEGPU/docs](https://github.com/FLAMEGPU/docs).
+The FLAME GPU documentation and user guide can be found at [https://flamegpu.readthedocs.io/en/master/](https://flamegpu.readthedocs.io/en/master/), with source hosted on GitHub at [FLAMEGPU/docs-legacy](https://github.com/FLAMEGPU/docs-legacy).
 
 
 ## Getting FLAME GPU
 
-Pre-compiled Windows binaries are available for the example projects in the [FLAME-GPU-SDK](https://github.com/FLAMEGPU/FLAMEGPU/releases), available as an archive for each release.
+Pre-compiled Windows binaries are available for the example projects in the [FLAME-GPU-SDK](https://github.com/FLAMEGPU/FLAMEGPU-legacy/releases), available as an archive for each release.
 
 Source is available from GitHub, either as a zip download or via `git`:
 
 ```
-git clone https://github.com/FLAMEGPU/FLAMEGPU.git
+git clone https://github.com/FLAMEGPU-legacy/FLAMEGPU.git
 ```
 Or
 ```
-git clone git@github.com:FLAMEGPU/FLAMEGPU.git
+git clone git@github.com:FLAMEGPU-legacy/FLAMEGPU.git
 ```
 
 ## Building FLAME GPU
@@ -104,7 +111,7 @@ Alternatively, to package FLAME GPU executables with a different file structure,
 ## Usage
 
 FLAME GPU can be executed as either a console application or as an interactive visualisation.
-Please see the [documentation](http://docs.flamegpu.com) for further details.
+Please see the [documentation](https://flamegpu.readthedocs.io/en/master/) for further details.
 
 ```
 # Console mode
@@ -114,7 +121,7 @@ usage: executable [-h] [--help] input_path num_iterations [cuda_device_id] [XML_
 usage: executable [-h] [--help] input_path [cuda_device_id]
 ```
 
-For further details, see the [documentation](http://docs.flamegpu.com) or see `executable --help`.
+For further details, see the [documentation](https://flamegpu.readthedocs.io/en/master/) or see `executable --help`.
 
 
 ### Running a Simulation on Windows
@@ -137,8 +144,8 @@ Assuming the `GameOfLife` example has been compiled for visualisation, there are
 
 ## How to Contribute
 
-To report FLAME GPU bugs or request features, please [file an issue directly using Github](http://github.com/FLAMEGPU/FLAMEGPU/issues).
-If you wish to make any contributions, please [issue a Pull Request on Github](https://github.com/FLAMEGPU/FLAMEGPU/pulls).
+To report FLAME GPU bugs or request features, please [file an issue directly using Github](http://github.com/FLAMEGPU/FLAMEGPU-legacy/issues).
+If you wish to make any contributions, please [issue a Pull Request on Github](https://github.com/FLAMEGPU/FLAMEGPU-legacy/pulls).
 
 
 ## Publications
@@ -175,9 +182,9 @@ FLAME GPU is copyright the University of Sheffield 2009 - 2018. Version 1.5.X is
 
 ## Release Notes
 
-### [1.5.0](https://github.com/FLAMEGPU/FLAMEGPU/releases/tag/v1.5.0)
+### [1.5.0](https://github.com/FLAMEGPU/FLAMEGPU-legacy/releases/tag/v1.5.0)
 
-+ Documentation now hosted on readthedocs, http://docs.flamegpu.com and https://github.com/flamegpu/docs
++ Documentation now hosted on readthedocs, https://flamegpu.readthedocs.io/en/master/ and https://github.com/flamegpu/docs-legacy
 + Supports CUDA 8 and CUDA 9
     + Removed SM20 and SM21 support from the default build settings (Deprecated / Removed by CUDA 8.0 / 9.0)
 + Graph communication for agents with new example
@@ -201,7 +208,7 @@ FLAME GPU is copyright the University of Sheffield 2009 - 2018. Version 1.5.X is
 + Improved state model diagram generator
 
 
-### [1.4.3](https://github.com/FLAMEGPU/FLAMEGPU/releases/tag/v1.4.3)
+### [1.4.3](https://github.com/FLAMEGPU/FLAMEGPU-legacy/releases/tag/v1.4.3)
 
 + Updated Circles Example
 + Purged binaries form history, reducing repository size
@@ -210,16 +217,16 @@ FLAME GPU is copyright the University of Sheffield 2009 - 2018. Version 1.5.X is
 + Fixed double precision support within spatial partitioning
 + Compile-time spatial partition configuration validation
 
-### [1.4.2](https://github.com/FLAMEGPU/FLAMEGPU/releases/tag/v1.4.2)
+### [1.4.2](https://github.com/FLAMEGPU/FLAMEGPU-legacy/releases/tag/v1.4.2)
 
 + Added support for continuous agents reading discrete messages.
 
-### [1.4.1](https://github.com/FLAMEGPU/FLAMEGPU/releases/tag/v1.4.1)
+### [1.4.1](https://github.com/FLAMEGPU/FLAMEGPU-legacy/releases/tag/v1.4.1)
 
 + Minor bug fixes and added missing media folder
 
 
-### [1.4.0](https://github.com/FLAMEGPU/FLAMEGPU/releases/tag/v1.4)
+### [1.4.0](https://github.com/FLAMEGPU/FLAMEGPU-legacy/releases/tag/v1.4)
 
 + FLAME GPU 1.4 for CUDA 7 and Visual Studio 2012
 
