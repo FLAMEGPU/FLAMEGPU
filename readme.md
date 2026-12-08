@@ -23,7 +23,7 @@ The advantages of our contribution are three fold.
 
 ## Documentation
 
-The FLAME GPU documentation and user guide can be found at [http://docs.flamegpu.com](http://docs.flamegpu.com), with source hosted on GitHub at [FLAMEGPU/docs](https://github.com/FLAMEGPU/docs).
+The FLAME GPU documentation and user guide can be found at [https://flamegpu.readthedocs.io/en/master/](https://flamegpu.readthedocs.io/en/master/), with source hosted on GitHub at [FLAMEGPU/docs-legacy](https://github.com/FLAMEGPU/docs-legacy).
 
 
 ## Getting FLAME GPU
@@ -111,7 +111,7 @@ Alternatively, to package FLAME GPU executables with a different file structure,
 ## Usage
 
 FLAME GPU can be executed as either a console application or as an interactive visualisation.
-Please see the [documentation](http://docs.flamegpu.com) for further details.
+Please see the [documentation](https://flamegpu.readthedocs.io/en/master/) for further details.
 
 ```
 # Console mode
@@ -121,7 +121,7 @@ usage: executable [-h] [--help] input_path num_iterations [cuda_device_id] [XML_
 usage: executable [-h] [--help] input_path [cuda_device_id]
 ```
 
-For further details, see the [documentation](http://docs.flamegpu.com) or see `executable --help`.
+For further details, see the [documentation](https://flamegpu.readthedocs.io/en/master/) or see `executable --help`.
 
 
 ### Running a Simulation on Windows
@@ -184,7 +184,7 @@ FLAME GPU is copyright the University of Sheffield 2009 - 2018. Version 1.5.X is
 
 ### [1.5.0](https://github.com/FLAMEGPU/FLAMEGPU-legacy/releases/tag/v1.5.0)
 
-+ Documentation now hosted on readthedocs, http://docs.flamegpu.com and https://github.com/flamegpu/docs
++ Documentation now hosted on readthedocs, https://flamegpu.readthedocs.io/en/master/ and https://github.com/flamegpu/docs-legacy
 + Supports CUDA 8 and CUDA 9
     + Removed SM20 and SM21 support from the default build settings (Deprecated / Removed by CUDA 8.0 / 9.0)
 + Graph communication for agents with new example
