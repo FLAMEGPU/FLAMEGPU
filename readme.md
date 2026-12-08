@@ -1,5 +1,12 @@
 # FLAME GPU
 
+> [!CAUTION]
+> **This repository contains the legacy version of FLAME GPU (1.x) which is no longer maintained.**
+>
+> This repository has been moved to https://github.com/FLAMEGPU/FLAMEGPU-legacy.
+>
+> **The https://github.com/FLAMEGPU/FLAMEGPU repo is transitioning to contain FLAME GPU >= 2 (previously at https://github.com/FLAMEGPU/FLAMEGPU2).**
+
 http://www.flamegpu.com
 
 Current version: `1.5.0`
